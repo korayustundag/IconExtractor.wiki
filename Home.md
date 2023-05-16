@@ -8,14 +8,14 @@ Icon Extractor is a library that allows you to extract icons from various file t
 - Easy-to-use API
 ## Installation
 To use Icon Extractor in your project, you can follow these steps:
-1. Clone the repository: `git clone https://github.com/username/repo.git`
+1. Clone the repository: `git clone https://github.com/korayustundag/IconExtractor.git`
 2. Build the solution in Visual Studio
-3. Reference the `IconExtractor.dll` in your project
+3. Reference the `libIconExtractor.dll` in your project
 4. Start using the library in your code
 ## Usage
 Here's an example of how to use Icon Extractor to extract and resize icons:
 ```csharp
-using IconExtractor;
+using libIconExtractor;
 
 // Create an instance of ShellIconExtractor
 using (ShellIconExtractor iconExtractor = new ShellIconExtractor("file.ico", 0))
