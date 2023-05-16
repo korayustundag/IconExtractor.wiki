@@ -42,4 +42,4 @@ The `ShellIconExtractor` class can throw the following exceptions:
 - `NotSupportedException`: Thrown if the operation is not supported.
 - `Exception`: Thrown for any other unhandled exception.
 
-For more information, refer to the [API Reference](api-reference.md) documentation.
+For more information, refer to the [API Reference](https://github.com/korayustundag/IconExtractor/wiki/API-Reference) documentation.
