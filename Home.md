@@ -30,3 +30,4 @@ using (ShellIconExtractor iconExtractor = new ShellIconExtractor("file.ico", 0))
     // ...
 }
 ```
+For more information, refer to the [Documentation](https://github.com/korayustundag/IconExtractor/wiki/Documentation).
